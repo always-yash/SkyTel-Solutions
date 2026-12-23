@@ -29,7 +29,7 @@ A modern, high-performance website for SkyTel Solutions — a B2B telecom servic
 
 SkyTel Solutions is a strategic partner for mission-critical connectivity, offering enterprise-grade telecom infrastructure services. This website showcases their capabilities, project portfolio, career opportunities, and provides a professional B2B contact flow with backend integration.
 
-**Live Demo:** [Add your URL here]
+**Live Demo:** http://always-yash.github.io/SkyTel-Solutions
 
 ---
 
